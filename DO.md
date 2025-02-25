@@ -10,3 +10,4 @@
 
 [![P2-2.png](https://i.postimg.cc/507LJJF3/P2-2.png)](https://postimg.cc/DJG8Qt6J)
 ## Part 3. Настройка сети ОС
+* 
